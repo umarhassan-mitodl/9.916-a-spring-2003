@@ -1,0 +1,46 @@
+{
+  "term": "Spring",
+  "year": "2003",
+  "level": [
+    "Graduate"
+  ],
+  "topics": [
+    [
+      "Mathematics",
+      "Probability and Statistics"
+    ],
+    [
+      "Science",
+      "Cognitive Science"
+    ]
+  ],
+  "legacy_uid": "77749369-7aa6-20fd-4129-e987eed3f987",
+  "instructors": {
+    "content": [
+      "922eaa24-6844-481d-0a45-3ec5df04c5bb"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "e52de2c4-e297-f9e2-40c3-be4d057d058a",
+    "website": "9-916-a-probability-and-causality-in-human-cognition-spring-2003"
+  },
+  "course_title": "Probability and Causality in Human Cognition",
+  "hide_download": true,
+  "course_description": "Probability theory captures a number of essential characteristics of human cognition, including aspects of perception, reasoning, belief revision, and learning. Expressions of degree of belief were used in language long before people began codifying the laws of probability theory. This course explores the history and debates over codifying the laws of probability, how probability theory applies to specific cognitive processes, how it relates to the human understanding of causality, and how new computational approaches to causal modeling provide a framework for understanding human probabilistic reasoning.\n\nThis class is suitable for advanced undergraduates or graduate students specializing in cognitive science, artificial intelligence, and related fields.\n",
+  "department_numbers": [
+    "9"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "9.916-A",
+  "course_image_thumbnail": {
+    "content": "8d750820-54d3-b6a6-254e-c3efb6e019ad",
+    "website": "9-916-a-probability-and-causality-in-human-cognition-spring-2003"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [],
+  "site_uid": "f6b0193e-d647-4097-ad20-e731b0510346",
+  "site_short_id": "9.916-a-spring-2003",
+  "site_url_path": "courses/9-916-a-probability-and-causality-in-human-cognition-spring-2003",
+  "title": "Course Metadata"
+}
